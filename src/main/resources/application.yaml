@@ -14,7 +14,7 @@ spring:
 
   ai:
     openai:
-      api-key: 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
+      api-key: <Put your open-ai key>
       embedding:
         options:
           model: text-embedding-3-small
